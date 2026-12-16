@@ -7,7 +7,7 @@ name = "Atuin"
 description.en = "Syncing and backing up encrypted shell history across devices"
 description.fr = "Synchroniser et sauvegarder votre historique de shell chiffré entre vos appareils"
 
-version = "18.27.0~ynh1"
+version = "18.28.0~ynh1"
 
 maintainers = ["ximikos"]
 
@@ -49,10 +49,10 @@ ram.runtime = "100M"
     [resources.sources]
 
     [resources.sources.main]
-    amd64.url = "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-x86_64-unknown-linux-musl.tar.gz"
-    amd64.sha256 = "12a43b764d564d1f7acfbdde14cc05ed1e92d7014e798187959c437cd38634c6"
-    arm64.url = "https://github.com/atuinsh/atuin/releases/download/v18.27.0/atuin-server-aarch64-unknown-linux-musl.tar.gz"
-    arm64.sha256 = "98c46d8fbc34e163c56da5280c62d000028209fc4e72ecc9cf94381626d18c2d"
+    amd64.url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-x86_64-unknown-linux-musl.tar.gz"
+    amd64.sha256 = "c68d148a9f8e798558ab31f8bb7e3aa9e0af158421a76152db923be3cb516e9f"
+    arm64.url = "https://github.com/atuinsh/atuin/releases/download/v18.28.0/atuin-server-aarch64-unknown-linux-musl.tar.gz"
+    arm64.sha256 = "6c9d39869205b41d43ff32b5be5fdf53e362fd747795e5452fba2c61f062c109"
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^atuin-server-x86_64-unknown-linux-musl\\.tar\\.gz$"
     autoupdate.asset.arm64 = "^atuin-server-aarch64-unknown-linux-musl\\.tar\\.gz$"
